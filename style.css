@@ -1,0 +1,93 @@
+body {
+    font-family: Georgia, serif;
+    background-color: #f3f6f4;
+    color: #12332e;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Headings */
+h1,
+h2 {
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    margin-top: 40px;
+    border-bottom: 3px solid #12332e;
+}
+
+/* Navigation */
+nav a {
+    margin-right: 15px;
+    color: #1f5fbf;
+}
+
+/* Header summary (Question / Data / Method / Result) */
+.glance dt {
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.byline {
+    font-family: Arial, sans-serif;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.glance dd {
+    margin-left: 0;
+}
+
+/* Main finding */
+.finding {
+    font-size: 1.2em;
+    border-left: 6px solid #12332e;
+    padding-left: 15px;
+}
+
+mark {
+    background-color: #e9f08c;
+}
+
+/* Images and figures */
+img {
+    max-width: 100%;
+    border: 3px solid #12332e;
+}
+
+figcaption {
+    font-size: 0.9em;
+}
+
+/* Tables */
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 2px solid #12332e;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #e3ebe6;
+}
+
+/* Code */
+pre {
+    background-color: #e3ebe6;
+    padding: 12px;
+    overflow-x: auto;
+}
