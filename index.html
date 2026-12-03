@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Title | Saxe, Trento, Walsh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="#introduction">Overview</a>
+    <a href="#data">Data</a>
+    <a href="#methods">Methods</a>
+    <a href="#results">Results</a>
+    <a href="#conclusion">Conclusion</a>
+  </nav>
+
+    <header>
+    <h1>Airbnb Listings in Boston: A Spatial Analysis of Price and Property Features</h1>
+    <p class="byline">Sabina Saxe, Ava Trento, Bridget Walsh</p>
+
+    <dl class="glance">
+      <dt>Question</dt>
+      <dd>How do Airbnb listing factors vary across Boston, and which are most closely associated with nightly price?</dd>
+      <dt>Data</dt>
+      <dd><em>Inside Airbnb</em> listings for Boston: 4,368 listings, cleaned to 22 features.</dd>
+      <dt>Method</dt>
+      <dd>blah</dd>
+      <dt>Result</dt>
+      <dd>blah blah</dd>
+    </dl>
+  </header>
+
+  <main>
+
+    <section id="introduction">
+      <h2>Project Introduction</h2>
+      <div class="content">
+        <p>STRAIGHT FROM PROPOSAL: Boston is a major city and a large tourist hub, with over 38 million
+        domestic visitors and 2 million international visitors in a year. Over recent 
+        years, Airbnb has been on the rise as an online booking marketplace. 
+        It offers travelers an alternative to traditional hotels and gives residents 
+        a way to earn income from their properties. This growth has also raised questions 
+        about housing availability, neighborhood change, and the overall distribution 
+        of short-term rentals across the city.</p>
+
+        <p>In this project, we analyze the Inside Airbnb dataset for Boston, which
+        contains several thousand listings along with spatial information and
+        multiple continuous features. We determine how listing factors vary across
+        the city and identify which factors are most closely associated with nightly
+        price. Through maps, summary statistics, and comparative visualizations, we
+        aim to show where listings are concentrated, how prices differ spatially,
+        and what listing features help explain these differences.</p>
+      </div>
+    </section>
+
+    <section id="data">
+      <h2>Introduction to the Data</h2>
+      <div class="content">
+        <p>ALSO FROM PROPOSAL:Our raw dataset from Inside Airbnb has 4,368 rows and 90 features,
+        available as a CSV file for use in a Jupyter Notebook. To meet the
+        requirement of fewer than 30 attributes, we cleaned the dataset to include
+        only the following 22 features. THERE IS PROB TOO MUCH GOING ON HERE BUT IDK 
+        WHAT SHE WANTS FROM US</p>
+
+
+        <div class="table-wrap">
+          <table>
+            <caption>Table 1. Features kept in the cleaned dataset</caption>
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th>Type</th>
+                <th>Description</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>id</td>
+                <td>Identifier</td>
+                <td>Unique, non-sequential numeric identifier for each Airbnb property</td>
+              </tr>
+              <tr>
+                <td>neighbourhood_cleansed</td>
+                <td>Spatial</td>
+                <td>Boston neighborhood where the Airbnb is located</td>
+              </tr>
+              <tr>
+                <td>latitude</td>
+                <td>Spatial</td>
+                <td>Latitudinal coordinate for an Airbnb</td>
+              </tr>
+              <tr>
+                <td>longitude</td>
+                <td>Spatial</td>
+                <td>Longitudinal coordinate for an Airbnb</td>
+              </tr>
+              <tr>
+                <td>price</td>
+                <td>Target</td>
+                <td>Numeric value for price per night</td>
+              </tr>
+              <tr>
+                <td>property_type</td>
+                <td>Categorical</td>
+                <td>Type of property (e.g. entire rental suite, entire condo)</td>
+              </tr>
+              <tr>
+                <td>room_type</td>
+                <td>Categorical</td>
+                <td>Type of room(s) (e.g. entire home/apartment, private room)</td>
+              </tr>
+              <tr>
+                <td>host_is_superhost</td>
+                <td>Categorical</td>
+                <td>Boolean (t/f) for whether the host is a &ldquo;superhost&rdquo;</td>
+              </tr>
+              <tr>
+                <td>accommodates</td>
+                <td>Continuous</td>
+                <td>Number of people the property can house</td>
+              </tr>
+              <tr>
+                <td>bedrooms</td>
+                <td>Continuous</td>
+                <td>Number of bedrooms in the property</td>
+              </tr>
+              <tr>
+                <td>beds</td>
+                <td>Continuous</td>
+                <td>Number of beds in the property</td>
+              </tr>
+              <tr>
+                <td>bathrooms</td>
+                <td>Continuous</td>
+                <td>Number of bathrooms in the property</td>
+              </tr>
+              <tr>
+                <td>amenities</td>
+                <td>Continuous</td>
+                <td>List of the property&rsquo;s features (e.g. Wifi, washer/dryer, air conditioning)</td>
+              </tr>
+              <tr>
+                <td>minimum_nights</td>
+                <td>Continuous</td>
+                <td>Minimum number of nights required to book the Airbnb</td>
+              </tr>
+              <tr>
+                <td>availability_365</td>
+                <td>Continuous</td>
+                <td>Number of days out of the next 365 that the listing is open for booking, as of the scrape date</td>
+              </tr>
+              <tr>
+                <td>number_of_reviews</td>
+                <td>Continuous</td>
+                <td>Total number of reviews for a property</td>
+              </tr>
+              <tr>
+                <td>first_review</td>
+                <td>Continuous</td>
+                <td>Date of the earliest review (YYYY-MM-DD)</td>
+              </tr>
+              <tr>
+                <td>last_review</td>
+                <td>Continuous</td>
+                <td>Date of the most recent review (YYYY-MM-DD)</td>
+              </tr>
+              <tr>
+                <td>number_of_reviews_ltm</td>
+                <td>Continuous</td>
+                <td>Number of reviews for a property in the last 12 months</td>
+              </tr>
+              <tr>
+                <td>review_scores_rating</td>
+                <td>Continuous</td>
+                <td>Average rating for a property based on its reviews</td>
+              </tr>
+              <tr>
+                <td>review_scores_location</td>
+                <td>Continuous</td>
+                <td>Average rating of the property&rsquo;s location</td>
+              </tr>
+              <tr>
+                <td>review_scores_value</td>
+                <td>Continuous</td>
+                <td>Average rating of the property&rsquo;s general value</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="methods">
+      <h2>Methods</h2>
+      <div class="content">
+        <p>blah</p>
+      </div>
+    </section>
+
+    <section id="results">
+      <h2>Results</h2>
+      <div class="content">
+        <p>This section is literally going to be hell save me pls</p>
+
+        <figure>
+          <img src="images/figure1.png" alt="Describe what the chart shows">
+          <figcaption>Figure 1. A caption that states the takeaway.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="conclusion">
+      <h2>Conclusion</h2>
+      <div class="content">
+        <p>What we learned, limitations in our analysis/ in the data, suggest next steps (again kill me now)</p>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
