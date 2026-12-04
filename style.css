@@ -55,6 +55,10 @@ mark {
 }
 
 /* Images and figures */
+figure {
+    margin: 0 0 40px;
+}
+
 img {
     max-width: 100%;
     height: auto;
@@ -62,7 +66,7 @@ img {
 
 figcaption {
     font-size: 0.9em;
-    margin-top: 15px;
+    margin-top: 8px;
 }
 
 /* Tables */
@@ -96,12 +100,13 @@ pre {
 iframe {
     display: block;
     width: 100%;
+    border: 0;
 }
 
 .viz-map {
-    height: 766px;
+    height: 760px;
 }
 
-.viz-short {
+.viz-tall {
     height: 550px;
 }
