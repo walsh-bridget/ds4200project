@@ -58,7 +58,6 @@ mark {
 img {
     max-width: 100%;
     height: auto;
-    border: 3px solid #9fb5aa;
 }
 
 figcaption {
@@ -105,5 +104,5 @@ iframe {
 }
 
 .viz-short {
-    height: 600px;
+    height: 550px;
 }
