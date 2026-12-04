@@ -97,3 +97,12 @@ figure iframe {
   height: 550px;
   border: 0;
 }
+
+iframe {
+    display: block;
+    width: 100%;
+    height: 900px;
+    border: 0;
+}
+
+
