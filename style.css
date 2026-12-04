@@ -63,6 +63,7 @@ img {
 
 figcaption {
     font-size: 0.9em;
+    margin-top: 50px;
 }
 
 /* Tables */
@@ -97,7 +98,6 @@ iframe {
     display: block;
     width: 100%;
     border: 3px solid #9fb5aa;
-    box-sizing: border-box;
 }
 
 .viz-map {
@@ -105,5 +105,5 @@ iframe {
 }
 
 .viz-short {
-    height: 306px;
+    height: 600px;
 }
