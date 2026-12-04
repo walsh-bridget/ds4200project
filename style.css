@@ -16,7 +16,7 @@ h2 {
 
 h2 {
     margin-top: 40px;
-    border-bottom: 3px solid #12332e;
+    border-bottom: 3px solid #9fb5aa;
 }
 
 /* Navigation */
@@ -57,7 +57,8 @@ mark {
 /* Images and figures */
 img {
     max-width: 100%;
-    border: 3px solid #12332e;
+    height: auto;
+    border: 3px solid #9fb5aa;
 }
 
 figcaption {
@@ -92,16 +93,17 @@ pre {
     overflow-x: auto;
 }
 
-iframe1 {
+iframe {
     display: block;
     width: 100%;
-    height: 740px;
-    border: 0;
+    border: 3px solid #9fb5aa;
+    box-sizing: border-box;
 }
 
-iframe4_5 {
-    display: block;
-    width: 100%;
-    height: 300px;
-    border: 0;
+.viz-map {
+    height: 766px;
+}
+
+.viz-short {
+    height: 306px;
 }
