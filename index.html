@@ -51,6 +51,16 @@
         price. Through maps, summary statistics, and comparative visualizations, we
         aim to show where listings are concentrated, how prices differ spatially,
         and what listing features help explain these differences.</p>
+
+        <h3>Tasks</h3>
+        <ol class="tasks">
+          <li><strong>Discover</strong> the distribution of listings across Boston, and <strong>identify</strong> clusters and outliers in nightly price to facilitate further data exploration</li>
+          <li><strong>Compare</strong> and <strong>rank</strong> neighborhoods by median nightly price, and <strong>identify</strong> the most and least expensive neighborhoods</li>
+          <li><strong>Compare</strong> amenity prevalence between the most and least expensive neighborhoods, and <strong>identify</strong> the frequency in which certain amenities are present in listings in the least and most expensive neighborhoods</li>
+          <li><strong>Explore</strong> how amenities relate to price among same-size properties, and <strong>compare</strong> listings with and without a selected amenity</li>
+          <li><strong>Summarize</strong> the nightly price distribution for a selected neighborhood and bedroom count, <strong>comparing</strong> price ranges across different review counts</li>
+        </ol>
+        
       </div>
     </section>
 
@@ -199,7 +209,8 @@
           <iframe class="viz-map" src="viz1.html"
                   title="Map of Airbnb Listings Colored by Nightly Price within Neighborhood Boundaries"
                   loading="lazy"
-                  scrolling="no"></iframe>
+                  scrolling="no"
+          ></iframe>
           <figcaption>Figure 1) Airbnb listings are not spread evenly across Boston. There is a higher concentration of listings in more tourist-forward areas and historic neighborhoods, such as Back Bay, South End, North End, and Beacon Hill. Larger residential neighborhoods such as Dorchester, South Boston, and Roxbury, have a large number of listings but they are dispersed over a larger area. Outer neighborhoods like Mattapan, Hyde Park, and Roslindale have much fewer listings. Most dots fall in the blue-to-teal middle of the color scale, in the low hundreds of dollars per night, and the highest-priced listings (green and yellow) are scattered across neighborhoods rather than concentrated in one specific area. Within the dense central clusters the colors overlap heavily, which suggests that location alone does not explain price and that other listing features, such as amenities and reviews, also contribute to price by night.</figcaption>
         </figure>
 
@@ -207,7 +218,7 @@
           <img src="neighborhood_bar_chart.png"
                alt="Bar chart of median nightly price by Boston neighborhood"
                loading="lazy">
-          <figcaption>Figure 2) After seeing the geographical distribution of listing prices, this bar plot illustrates a direct comparison of listing prices by neighborhood. From this visualization, it is clear that there is substantial variation in Airbnb listing prices across Boston neighborhoods. The chart shows a gradual increase in listing price among the 12 neighborhoods. In terms of Airbnb listing price, Dorchester is the least expensive neighborhood and Longwood Medical Center is the most expensive neighborhood. This bar plot does not capture the extent of variation in listing prices within each neighborhood.</figcaption>
+          <figcaption>Figure 2) After seeing the geographical distribution of listing prices, this bar plot illustrates a direct comparison of listing prices by neighborhood. From this visualization, it is clear that there is substantial variation in Airbnb listing prices across Boston neighborhoods. The chart shows a gradual increase in listing price among the 12 neighborhoods. In terms of Airbnb listing price, Dorchester is the least expensive neighborhood and Longwood Medical Area is the most expensive neighborhood. This bar plot does not capture the extent of variation in listing prices within each neighborhood.</figcaption>
         </figure>
 
         <figure>
@@ -221,16 +232,18 @@
           <iframe class="viz-4" src="viz4.html"
                   title="Relationship between Amenities and Price for Same Size Properties"
                   loading="lazy"
+                  scrolling="no"
           ></iframe>
-          <figcaption>Figure 4) Amenities are associated with price differences among same-size properties, but the strongest premiums come from features that reflect the building itself. Elevators and gyms show the largest premiums (roughly +50 and +40 percentage points) but are rare, and owners usually can't add them. Common amenities like air conditioning and washers sit near the zero line, meaning they're expected by guests and don't let hosts charge more. Free parking shows a discount, likely because it's more common in lower-priced outlying neighborhoods rather than because it lowers prices. Overall, amenities explain only part of the price variation among similar listings, so hosts should use them to match what competitors offer rather than to justify a big price increase.</figcaption>
+          <figcaption>Figure 4) Amenities are associated with price differences among same-size properties, but the strongest premiums come from features that reflect the building itself. Elevators and gyms show the largest premiums (roughly +50 and +40 percentage points) but are rare, and owners usually cannot add them to their listing. Common amenities like air conditioning and washers sit near the zero line, meaning they're expected by guests and don't let hosts charge more. Free parking shows a discount, likely because it's more common in lower-priced outlying neighborhoods rather than because it lowers prices. Overall, amenities explain only part of the price variation among similar listings, so hosts should use them to match what competitors offer rather than to justify a big price increase.</figcaption>
         </figure>
 
         <figure>
           <iframe class="viz-5" src="viz5.html"
                   title="Competitive Price Analysis"
                   loading="lazy"
+                  scrolling="no"
           ></iframe>
-          <figcaption>Figure 5) The competitive pricing zone shows hosts a realistic price range for their neighborhood and bedroom count, with the median as a baseline. The linked scatter and brush add a second layer: by selecting low or high review counts, users can see how the price range shifts as a listing becomes more established (has more reviews). Comparing the blue selection against the gray whole-zone box shows whether listings with many reviews tend to price above the baseline, and whether new listings tend to price below it. The scatter also shows wide spread at every review level, so reviews alone don't determine price. For hosts, this means starting near the zone median, pricing toward the lower end while reviews are few, and moving up within the zone's range as the listing builds a track record.</figcaption>
+          <figcaption>Figure 5) The competitive pricing zone shows Airbnb hosts a realistic price range for their neighborhood and bedroom count, with the median price as a baseline. The linked scatter and brush add a second layer: by selecting low or high review counts, users can see how the price range shifts as a listing becomes more established (has more reviews). Comparing the blue selection against the gray whole-zone box shows whether listings with many reviews tend to price above the baseline, and whether new listings tend to price below it. The scatter also shows wide spread at every review level, so reviews alone don't determine price. For hosts, this means starting near the zone median, pricing toward the lower end while reviews are few, and moving up within the zone's range as the listing builds a track record.</figcaption>
         </figure>
 
       </div>
