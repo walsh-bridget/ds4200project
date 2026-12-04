@@ -62,7 +62,7 @@ img {
 
 figcaption {
     font-size: 0.9em;
-    margin-top: 20px;
+    margin-top: 15px;
 }
 
 /* Tables */
@@ -96,7 +96,6 @@ pre {
 iframe {
     display: block;
     width: 100%;
-    border: 3px solid #9fb5aa;
 }
 
 .viz-map {
