@@ -1,143 +1,167 @@
 
-/* General page styling */
-body {
-    font-family: 'Lato', Arial, sans-serif;
-    background-color: #f7f5f0;
-    color: #303b43;
-    max-width: 950px;
-    margin: 0 auto;
-    padding: 30px;
-    line-height: 1.7;
+/* GENERAL PAGE */
+* {
+    box-sizing: border-box;
 }
 
-/* Headings */
-h1,
-h2,
-h3 {
-    font-family: 'Georgia', serif;
-    color: #233d4d;
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #f5f3ee;
+    color: #38434a;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 35px;
+    line-height: 1.75;
+}
+
+/* HEADER */
+header {
+    background-color: #263f50;
+    color: white;
+    padding: 45px 40px;
+    border-radius: 16px;
+    margin-bottom: 30px;
 }
 
 h1 {
-    font-size: 2.5em;
-    margin-bottom: 10px;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.6em;
+    line-height: 1.25;
+    color: white;
+    margin-top: 0;
+    margin-bottom: 15px;
 }
 
-h2 {
-    font-size: 1.8em;
-    margin-top: 45px;
-    padding-bottom: 10px;
-    border-bottom: 2px solid #b7c9bd;
+.byline {
+    font-size: 1.05em;
+    color: #d5e0df;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
 }
 
-h3 {
-    font-size: 1.3em;
-    margin-top: 30px;
-    color: #527568;
-}
-
-/* Navigation tabs */
+/* NAVIGATION TABS */
 nav {
     display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 25px 0 35px;
-    padding: 10px;
-    background-color: #e8ede7;
+    gap: 12px;
+    margin-bottom: 30px;
+    padding: 12px;
+    background-color: #e5e9e3;
     border-radius: 12px;
 }
 
 nav a {
-    display: inline-block;
+    flex: 1;
+    text-align: center;
     text-decoration: none;
-    color: #344f49;
-    font-family: 'Lato', Arial, sans-serif;
     font-weight: bold;
-    font-size: 0.95em;
-    padding: 10px 20px;
+    color: #344f49;
+    background-color: #ffffff;
+    padding: 13px 10px;
     border-radius: 8px;
-    transition: all 0.2s ease;
+    transition: 0.25s;
 }
 
 nav a:hover {
     background-color: #527568;
-    color: #ffffff;
+    color: white;
+    transform: translateY(-3px);
 }
 
-/* Header summary (Question / Data / Method / Result) */
+/* SUMMARY BOX */
 .glance {
-    background-color: #edf1eb;
-    padding: 20px 25px;
+    background-color: #f3f2ec;
+    color: #38434a;
+    padding: 25px 30px;
     border-radius: 12px;
-    margin: 25px 0;
+    margin: 25px 0 0;
 }
 
 .glance dt {
-    font-family: 'Lato', Arial, sans-serif;
     font-weight: bold;
     color: #527568;
+    font-size: 1.05em;
     margin-top: 12px;
-}
-
-.byline {
-    font-family: 'Lato', Arial, sans-serif;
-    font-size: 1.1em;
-    font-weight: bold;
-    color: #718078;
-    margin-top: 0;
 }
 
 .glance dd {
     margin-left: 0;
 }
 
+/* SECTION HEADINGS */
+h2 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2em;
+    color: #263f50;
+    margin-top: 55px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #9eb5a8;
+}
+
+h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.4em;
+    color: #527568;
+    margin-top: 30px;
+}
+
+/* CONTENT */
+.content {
+    background-color: #ffffff;
+    padding: 30px 35px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(38, 63, 80, 0.06);
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
 .tasks {
-    padding-left: 22px;
+    padding-left: 25px;
 }
 
 .tasks li {
-    margin-bottom: 10px;
+    margin-bottom: 12px;
+    padding-left: 5px;
 }
 
-/* Main finding */
-.finding {
-    font-size: 1.15em;
-    background-color: #e9eee8;
-    border-left: 5px solid #527568;
-    padding: 18px 22px;
-    border-radius: 0 10px 10px 0;
-    margin: 25px 0;
-}
-
-mark {
-    background-color: #e9dfb8;
-    color: #303b43;
-    padding: 2px 4px;
-    border-radius: 3px;
-}
-
-/* Images and figures */
+/* FIGURE DESCRIPTIONS */
 figure {
-    margin: 0 0 40px;
+    margin: 0 0 45px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e3e8e2;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 10px;
+figure:last-child {
+    border-bottom: none;
 }
 
 figcaption {
-    font-size: 0.9em;
-    color: #718078;
-    margin-top: 10px;
-    font-style: italic;
+    font-size: 0.95em;
+    color: #58666b;
+    margin-top: 15px;
+    line-height: 1.8;
+}
+
+/* IMAGES */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 0 auto;
 }
 
 iframe {
     display: block;
     width: 100%;
-    border: 0;
+    border: none;
     border-radius: 10px;
 }
 
@@ -153,41 +177,90 @@ iframe {
     height: 500px;
 }
 
-/* Tables */
+/* TABLES */
 .table-wrap {
     overflow-x: auto;
     border-radius: 10px;
+    margin: 25px 0;
 }
 
 table {
     width: 100%;
     border-collapse: collapse;
-    background-color: #ffffff;
+    background-color: white;
+}
+
+caption {
+    font-weight: bold;
+    color: #263f50;
+    padding: 12px;
+    font-size: 1.05em;
 }
 
 th,
 td {
-    border: 1px solid #d5ded6;
+    border: 1px solid #dce3dc;
     padding: 12px;
     text-align: left;
 }
 
 th {
-    background-color: #e8ede7;
+    background-color: #e5ece6;
     color: #344f49;
-    font-family: 'Lato', Arial, sans-serif;
 }
 
 tr:nth-child(even) {
-    background-color: #f4f6f2;
+    background-color: #f7f8f5;
 }
 
-/* Code */
+/* MAIN FINDING */
+.finding {
+    font-size: 1.15em;
+    background-color: #edf2ed;
+    border-left: 5px solid #527568;
+    padding: 20px;
+    border-radius: 0 10px 10px 0;
+}
+
+/* HIGHLIGHTS */
+mark {
+    background-color: #e9dfb8;
+    color: #263f50;
+    padding: 3px 5px;
+    border-radius: 4px;
+}
+
+/* CODE */
 pre {
-    background-color: #e9eee8;
-    color: #344f49;
+    background-color: #edf1eb;
     padding: 18px;
     border-radius: 10px;
     overflow-x: auto;
-    border: 1px solid #d5ded6;
+}
+
+/* MOBILE */
+@media (max-width: 650px) {
+    body {
+        padding: 15px;
+    }
+
+    header {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        flex: 1 1 40%;
+    }
+
+    .content {
+        padding: 20px;
+    }
 }
